@@ -1,4 +1,4 @@
-There are several email templates that you can modify to your hearts content. Here you'll find the documentation for the email templates variables available for use.
+There are several email templates that you can modify to your hearts content. Here you'll find the documentation for the email templates variables available for use. These templates use [Liquid](https://shopify.github.io/liquid/tags/variable/) for rendering. You can insert the variable raw using `{{ VariableName }}`.
 
 ## Maintenance Email
 
