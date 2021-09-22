@@ -5,7 +5,8 @@ There are several email templates that you can modify to your hearts content. He
 | Variable    | Description                                   |
 |-------------|-----------------------------------------------|
 | ServiceName | The name of the service being worked on       |
-| StartDate   | Date/Time the maintenance will start          |
+| StartedDate | Date/Time the maintenance will start          |
+| EndedDate   | Date/Time the maintenance will end            |
 | Description | Description of the maintenance                |
 | CreatedAt   | Time the maintenance notification was created |
 
@@ -14,7 +15,8 @@ There are several email templates that you can modify to your hearts content. He
 | Variable               | Description                                   |
 |------------------------|-----------------------------------------------|
 | ServiceName            | The name of the service being worked on       |
-| MaintenanceStartDate   | Date/Time the maintenance will start          |
+| MaintenanceStartedDate | Date/Time the maintenance will start          |
+| MaintenanceEndedDate   | Date/Time the maintenance will end            |
 | MaintenanceDescription | Description of the maintenance                |
 | MatinenanceCreatedAt   | Time the maintenance notification was created |
 | Message                | The new maintenance message                   |
